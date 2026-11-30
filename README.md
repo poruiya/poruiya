@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=57CDF1&width=435&lines=Self-Taught+Developer;+Web+Developer;No+Limits,+Just+Build!)](https://git.io/typing-svg)
 
-I'm Poruiya, a 18 Year old coder from Iran, programming since I was 10. I'm a self-taught web developer, building Sites and managing servers. My motto: *"Programming has no limits, just try to build your idea!"* I code for fun, create scripts, and I'm learning C++ in class while exploring new tech.
+I'm Poruiya, a 18 Year old coder from Iran, programming since I was 10. I'm a self-taught web developer, building Sites and managing servers. My motto: *"Programming has no limits, just try to build your idea!"* I code for fun, create scripts
 
 ## 💡 About Me
 
@@ -11,17 +11,10 @@ I'm Poruiya, a 18 Year old coder from Iran, programming since I was 10. I'm a se
 - **Skills**: Self-taught web dev (HTML, CSS, JS, Nextjs) + Backend (Node.js)
 - **Fun Fact**: My first script was a bot that sent random memes!
 
-## 🚀 What I Do
-
-- **🤖 Discord Bots**: Building bots for moderation, fun, and automation.
-- **🖧 Server Management**: Creating and moderating vibrant Discord servers.
-- **🌐 Web Development**: Crafting websites with modern tools, all self-taught.
-- **📜 Scripts**: Writing fun or useful scripts in Python, JS, and more.
-
 ## 🛠️ Skills
 
 ### Front-End Development
-![Front-End Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,sass,tailwind,styledcomponents,ts,webpack)
+![Front-End Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,sass,tailwind,styledcomponents,ts)
 
 ### Back-End Development
 ![Back-End Skills](https://skillicons.dev/icons?i=nodejs,php,laravel,py,dotnet,mongodb,mysql,discordjs)
@@ -39,12 +32,6 @@ I'm Poruiya, a 18 Year old coder from Iran, programming since I was 10. I'm a se
 
 ### Operating Systems
 ![OS Skills](https://skillicons.dev/icons?i=linux,arch,kali,windows)
-
-### Scripting / Automation
-![Scripting Skills](https://skillicons.dev/icons?i=bash,powershell,regex)
-
-### Desktop Apps
-![Desktop Skills](https://skillicons.dev/icons?i=electron)
 
 ### Other
 ![Other Skills](https://skillicons.dev/icons?i=discord,gmail,instagram)
